@@ -12,7 +12,7 @@ ____________________________________
 | email          | String         | not null, indexed, unique
 | password_digest| String         | not null
 | session_token  | String         | not null, indexed, unique
-| create_on      | datetime       | not null
+| created_on      | datetime       | not null
 |profile_pic_url | String         | not null
 
 
