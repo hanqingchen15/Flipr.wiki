@@ -3,7 +3,7 @@
 *Flickr Clone Database Schema*
 ____________________________________
 
-`Users`
+### `Users` ###
 
 | Column Name     | Data Type      | Details       |
 | :------------- | :------------- |:------------- |
@@ -21,7 +21,7 @@ ____________________________________
 * has many `albums`
 * has many `comments`
 
-`Photos`
+### `Photos` ###
 
 | Column Name    | Data Type      | Details        |
 | :------------- | :------------- | :------------- |
@@ -35,7 +35,7 @@ ____________________________________
 * `owner_id` references users
 * has many albums through `PhotoAlbums` table
 
-`Albums`
+### `Albums` ###
 
 | Column Name    | Data Type      | Details        |
 | :------------- | :------------- | :------------- |
@@ -48,7 +48,7 @@ ____________________________________
 * `creator_id` references users
 * has many `photos` through `PhotoAlbums` table
 
-`PhotoAlbums`
+### `PhotoAlbums` ###
 
 | Column Name    | Data Type      | Details        |
 | :------------- | :------------- | :------------- |
@@ -59,7 +59,7 @@ ____________________________________
 * `album_id` references albums
 * `photo_id` references photos
 
-`Comments`
+### `Comments` ###
 
 | Column Name    | Data Type      | Details        |
 | :------------- | :------------- | :------------- |
@@ -73,7 +73,7 @@ ____________________________________
 * `commentor_id` references users
 * `photo_id` references photos
 
-`Tags`
+### `Tags` ###
 
 | Column Name    | Data Type      | Details        |
 | :------------- | :------------- | :------------- |
