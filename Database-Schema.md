@@ -20,6 +20,7 @@ ____________________________________
 * has many `photos`
 * has many `albums`
 * has many `comments`
+* `username`, `email`, `session_token` validation: `indexed: true`, `uniqueness: true`
 
 ### `photos` ###
 
@@ -34,6 +35,7 @@ ____________________________________
 
 * `owner_id` references users
 * has many albums through `PhotoAlbums` table
+* `image_url`, `name` validation: `uniqueness: true`
 
 ### `albums` ###
 
@@ -47,6 +49,7 @@ ____________________________________
 
 * `creator_id` references users
 * has many `photos` through `PhotoAlbums` table
+
 
 ### `photo_albums` ###
 
