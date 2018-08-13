@@ -1,6 +1,6 @@
 Welcome to the Flippr Project wiki!
 
-~~live version on heroku~~ *work in progress!*
+[live version](http://flipr-app.herokuapp.com/)
 
 Flippr Design Documents
 -----
